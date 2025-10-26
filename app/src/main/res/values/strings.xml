@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Flight Tickets</string>
+    <string name="description_add_flight">Agregar nuevo vuelo</string>
+    <string name="description_flight_icon">Icono de vuelo</string>
+</resources>
